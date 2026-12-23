@@ -7,7 +7,7 @@
 分屏主题外壳工具：在分屏/副屏上显示「药丸遮罩」——孔外整屏纯黑遮盖，孔内透明透出底层画面（高德地图/投屏内容），孔边缘为细亮线 + 渐变光晕。
 ![](预览1.jpg)
 ![](预览2.jpg)
-
+![](哈弗益达偷盗开源CarPlayUltra主题冒充王工倒卖.jpg)
 ## 产物
 
 - APK：`dist/AndroidCarCarPlayUltra_v4.1.apk`（v4.0 / v3.0 旧包仍保留，minSdk 28，targetSdk 30，签名沿用工程外 keystore（口令与路径不随源码分发））
